@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4eee2" />
+    <title>A card for Mom</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="scene">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+
+      <section class="card-world" aria-label="Interactive birthday experience">
+        <button class="envelope" type="button" aria-label="Open the envelope">
+          <span class="envelope-shadow"></span>
+          <span class="envelope-back"></span>
+          <span class="envelope-letter"><span class="letter-mark"></span></span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-seal"><span></span></span>
+          <span class="envelope-leaf leaf-left"></span>
+          <span class="envelope-leaf leaf-right"></span>
+        </button>
+        <span class="garden-orbit orbit-one" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="garden-orbit orbit-two" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="memory-window window-one" aria-hidden="true"><i></i></span>
+        <span class="memory-window window-two" aria-hidden="true"><i></i></span>
+      <div class="card-shell">
+        <div class="card" role="button" tabindex="0" aria-label="Open the card" aria-expanded="false">
+          <span class="card-face card-cover" aria-hidden="true">
+            <span class="border border-outer"></span>
+            <span class="border border-inner"></span>
+            <span class="sprig sprig-top"><i></i><i></i><i></i><i></i></span>
+            <span class="sprig sprig-bottom"><i></i><i></i><i></i><i></i></span>
+            <span class="flower flower-one"><b></b><b></b><b></b><b></b><em></em></span>
+            <span class="flower flower-two"><b></b><b></b><b></b><b></b><em></em></span>
+            <span class="cover-greeting">Happy<br><em>Birthday</em></span>
+            <span class="seal"><span></span></span>
+          </span>
+
+          <span class="card-face card-inside" aria-hidden="true">
+            <span class="inside-page left-page">
+              <span class="watercolor wash-left"></span>
+              <div class="bouquet-activity">
+                <span class="activity-eyebrow">A bouquet for Mom</span>
+                <strong class="activity-title">Pick a flower<br>to add to your bouquet.</strong>
+                <span class="activity-instruction">Each bloom reveals another reason you are loved.</span>
+                <div class="flower-picker" role="group" aria-label="Choose a flower to add">
+                  <button class="flower-choice choice-daisy" type="button" data-bloom="1" aria-label="Add a pink daisy"><i></i><i></i><i></i><i></i><b></b></button>
+                  <button class="flower-choice choice-rose" type="button" data-bloom="2" aria-label="Add a rose"><i></i><i></i><i></i><i></i><b></b></button>
+                  <button class="flower-choice choice-wild" type="button" data-bloom="3" aria-label="Add a wildflower"><i></i><i></i><i></i><i></i><b></b></button>
+                  <button class="flower-choice choice-cosmos" type="button" data-bloom="4" aria-label="Add a cosmos flower"><i></i><i></i><i></i><i></i><i></i><b></b></button>
+                  <button class="flower-choice choice-sun" type="button" data-bloom="5" aria-label="Add a golden flower"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></button>
+                  <button class="flower-choice choice-bell" type="button" data-bloom="6" aria-label="Add a bell flower"><i></i><i></i><i></i><b></b></button>
+                </div>
+                <div class="reason-card" aria-live="polite"><span class="reason-label">I love you because</span><span class="reason-text">Place holder text</span></div>
+              </div>
+            </span>
+            <span class="inside-page right-page">
+              <span class="watercolor wash-right"></span>
+              <span class="stem stem-right"></span>
+              <span class="pop-bouquet">
+                <svg class="bouquet-stems" viewBox="0 0 300 400" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M150 400 C141 336 104 266 74 210"></path>
+                  <path d="M150 400 C158 286 168 165 175 95"></path>
+                  <path d="M150 400 C188 340 220 279 242 245"></path>
+                  <path d="M150 400 C125 320 125 217 124 148"></path>
+                  <path d="M150 400 C190 303 217 209 224 147"></path>
+                  <path d="M150 400 C101 352 73 322 54 292"></path>
+                  <path class="filler-stem" d="M150 400 C139 321 145 255 151 196"></path>
+                  <path class="filler-stem" d="M150 400 C176 335 191 291 197 241"></path>
+                  <path class="filler-stem" d="M150 400 C126 346 107 313 91 255"></path>
+                  <path class="fine-stem" d="M150 400 C118 345 101 310 92 280"></path>
+                </svg>
+                <span class="pop-leaf pop-leaf-one"></span>
+                <span class="pop-leaf pop-leaf-two"></span>
+                <span class="pop-leaf pop-leaf-three"></span>
+                <span class="pop-leaf pop-leaf-four"></span>
+                <span class="filler filler-one"></span><span class="filler filler-two"></span><span class="filler filler-three"></span>
+                <span class="pop-bloom bloom-one daisy"><b></b><b></b><b></b><b></b><em></em></span>
+                <span class="pop-bloom bloom-two garden-rose"><b></b><b></b><b></b><b></b><em></em></span>
+                <span class="pop-bloom bloom-three wildflower"><b></b><b></b><b></b><b></b><em></em></span>
+                <span class="pop-bloom bloom-four cosmos"><b></b><b></b><b></b><b></b><b></b><em></em></span>
+                <span class="pop-bloom bloom-five golden"><b></b><b></b><b></b><b></b><b></b><b></b><em></em></span>
+                <span class="pop-bloom bloom-six bellflower"><b></b><b></b><b></b><em></em></span>
+              </span>
+              <span class="inside-flower flower-b"><b></b><b></b><b></b><b></b><em></em></span>
+              <span class="inside-flower flower-c"><b></b><b></b><b></b><b></b><em></em></span>
+              <span class="sparkle s1"></span><span class="sparkle s2"></span><span class="sparkle s3"></span>
+              <button class="final-button" type="button">See your birthday surprise <span>→</span></button>
+            </span>
+          </span>
+        </div>
+      </div>
+      </section>
+
+      <section class="final-screen" aria-hidden="true">
+        <div class="falling-petals" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="final-garden final-garden-left"><i></i><i></i><i></i></div>
+        <div class="final-garden final-garden-right"><i></i><i></i><i></i></div>
+        <div class="final-content">
+          <span class="final-eyebrow">For Mom, with love</span>
+          <div class="final-flower" aria-label="Poinsettia"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div>
+          <h1>Happy Birthday</h1>
+          <p>I love you because you are my loving, amazing, and beautiful Mom.</p>
+          <span class="final-signature">Jack</span>
+        </div>
+        <button class="final-restart" type="button">Start again</button>
+      </section>
+
+      <button class="replay" type="button" aria-label="Start the envelope experience again"><span class="replay-arrow"></span><span>Restart</span></button>
+    </main>
+    <script src="/main.js"></script>
+  </body>
+</html>
